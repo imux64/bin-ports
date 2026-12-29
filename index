@@ -1,0 +1,152 @@
+# PAKGER-BIN-INDEX 1
+# name|version|arch|depends|sha256|archive|description
+autoconf|2.71|x86_64|m4|1e3bec2551f8db61fa00834591fab189fde3db922ac4fd6b3f6919f6a4ac9d43|packages/autoconf-2.71-x86_64.imuxpkg|Generates configure scripts from templates
+automake|1.16.5|x86_64|autoconf|ad460a6a1c0c591a01f64e0aabee633b0f42b39fa4e4f1a1e744bde3866a8f05|packages/automake-1.16.5-x86_64.imuxpkg|Generates Makefile.in files from Makefile.am
+binutils|2.47|x86_64|zlib|15991e79b6908c37ebe3d3d37fbd1c70923bb8522adebc1fd4b7a3f0c5e4c5d6|packages/binutils-2.47-x86_64.imuxpkg|GNU assembler, linker and binary utilities
+bison|3.8.2|x86_64|m4|45d12d5e2f6f6593903bbe82d73835cfa8ae94d26d84a662e70f9e3df0ce170a|packages/bison-3.8.2-x86_64.imuxpkg|General-purpose parser generator
+bzip2|1.0.8|x86_64||c2c2165eeaa1447af8483998e1a3f1cc16f6dcb921e81477289caddbdf52380a|packages/bzip2-1.0.8-x86_64.imuxpkg|High-quality block-sorting compressor
+ca-certificates|20261130|x86_64|openssl|3da7db4088c3b0aa4ab4e640927bc23b3815f574530bd72a68a26f84bb7976f1|packages/ca-certificates-20261130-x86_64.imuxpkg|Mozilla root CA certificates and the IMUX system trust bundle
+coreutils|9.4|x86_64||a331179393eab366cf7df6d7ec676231d6b41b6f910a25b8c4b2e347dbc7758f|packages/coreutils-9.4-x86_64.imuxpkg|Basic file, shell and text utilities (ls, cp, cat, ...)
+curl|8.5.0|x86_64|openssl zlib|8b580e931eff972f54c89fb2242e259c0aafa713be76cc1845d4a0133d62ab18|packages/curl-8.5.0-x86_64.imuxpkg|Command-line tool and library for transferring data with URLs
+dbus|1.16.6|x86_64|expat|fd152ee33fa2c2dca202f439bcfb297b790380fb12cd0edc22f3789a068dc0a5|packages/dbus-1.16.6-x86_64.imuxpkg|Inter-process message bus system
+dhcpcd|10.0.6|x86_64||579862f202acacb7abc9e4115af18d9f08af3d71f67e8fd9dd783bb43769c769|packages/dhcpcd-10.0.6-x86_64.imuxpkg|DHCP and IPv6RA client
+dosfstools|4.2|x86_64||f6405650646a759d356073d9370a22c2d9dd0129c473efd3990689abc05b0310|packages/dosfstools-4.2-x86_64.imuxpkg|Utilities for FAT filesystems
+e2fsprogs|1.47.3|x86_64|util-linux zlib|76ded2823f1c362e12de7cfb0816d5df649b15f9ef586b43665aa86c8af7696c|packages/e2fsprogs-1.47.3-x86_64.imuxpkg|Utilities and libraries for ext2, ext3 and ext4 filesystems
+eudev|3.2.14|x86_64|kmod gperf libcap|0f6dd09498b7321f9c88947eb15da5f932f05ec94e1090996a809571528484c5|packages/eudev-3.2.14-x86_64.imuxpkg|Device manager and udev-compatible daemon
+expat|2.5.0|x86_64||42928853897518e720cc217dfc534f9b42cbd11633ac888d32905412c39fff96|packages/expat-2.5.0-x86_64.imuxpkg|Stream-oriented XML parser library
+fastfetch|2.69.0|x86_64||e03ebb4fe87977d2758a866d66b09af1a20bce39e06bf0ebd8078186cc3116a7|packages/fastfetch-2.69.0-x86_64.imuxpkg|Fast system information tool (needs GCC 13 or newer)
+file|5.45|x86_64|zlib|14267d30d925f06affcf8e904285bbc975373ff62e81502a59becff75523650e|packages/file-5.45-x86_64.imuxpkg|File type identification utility and libmagic
+findutils|4.9.0|x86_64||de6306d130e39fdaa50132a52a6a021a30917bff488b8b8bd55e1c693c7279fb|packages/findutils-4.9.0-x86_64.imuxpkg|Find, locate and xargs
+flex|2.6.4|x86_64|m4|5b01eafe4f635f199858e8cc47cff273397a566bf95542452d970a6020e03acd|packages/flex-2.6.4-x86_64.imuxpkg|Fast lexical analyzer generator
+freetype|2.13.2|x86_64|zlib libpng bzip2|fd3d917e5c96469bb0c761f486497fe19966aadbce4006f0ea77155abb01e766|packages/freetype-2.13.2-x86_64.imuxpkg|Font rendering library
+gcc|16.2.0|x86_64|gmp mpfr mpc zlib zstd|0a792cd5bf62baf6004f3dfa614193c79097709f1a59b1a1a0035c5e840f15f7|https://github.com/imux64/bin-ports/releases/download/v2026.12.24/gcc-16.2.0-x86_64.imuxpkg|GNU Compiler Collection with C and C++ frontends
+gdbm|1.23|x86_64||d15d885330a5efe6049504e9244288dca5e615f489aebabf71ab13ee00219d4a|packages/gdbm-1.23-x86_64.imuxpkg|GNU database library
+gettext|0.22.4|x86_64||0390f2fe92e6f2b6db80f25b7ac3494f52d824e267a425608adab947c16dd52e|packages/gettext-0.22.4-x86_64.imuxpkg|GNU internationalization tools and libintl
+git|2.43.0|x86_64|curl openssl zlib expat|3a784de04af37f049036d56c59c27eb29de57b9a76d22f5cfa57f0eaad10f8a6|https://github.com/imux64/bin-ports/releases/download/v2026.12.24/git-2.43.0-x86_64.imuxpkg|Distributed version control system
+gmp|6.3.0|x86_64||1671e922315601ebcc2bdd4c5265167f743473f2fa9c0ae566f9a304c6e0ca3c|packages/gmp-6.3.0-x86_64.imuxpkg|GNU multiple precision arithmetic library
+gperf|3.1|x86_64||ecb89db9cdcfc35bb21ecd9c69bb48420de2295cca4fc1c1d496caf50882caa1|packages/gperf-3.1-x86_64.imuxpkg|Perfect hash function generator
+grep|3.11|x86_64||4b17f510b9c2d40911796f1df2a6f8ec6ee78b5e860e8729a6f528fb574abd38|packages/grep-3.11-x86_64.imuxpkg|Searches files for lines matching a pattern
+grub|2.16|x86_64|freetype gettext libusb ncurses xz zlib|6928bbc726a768f90cb4e036f55568d5c0b5d15959ad59be98dd42bf3aefd30b|packages/grub-2.16-x86_64.imuxpkg|GNU GRand Unified Bootloader for BIOS and x86_64 UEFI systems
+gzip|1.13|x86_64||6fe820b48b03333ad716ad9b84c50463e1ef54605739fd98bede5cdcd97ab33e|packages/gzip-1.13-x86_64.imuxpkg|GNU compression utility
+inetutils|2.5|x86_64||e0202a802cf25e73dcd9c867d05587b23ea3b4d19ea2e967f54bfe45fe14255a|packages/inetutils-2.5-x86_64.imuxpkg|Network utilities: ping, hostname, ftp, telnet, ...
+iproute2|6.18.0|x86_64|libcap|9b4ebf98f5c3dd7d2d663921b57f96a238f65d0f4f71d74575275db70370fbe1|packages/iproute2-6.18.0-x86_64.imuxpkg|Linux IP routing and traffic-control utilities
+iw|6.17|x86_64|libnl3|d329eace0f222a42018eb8598905c71577449b10077dabf9290698547f2f2989|packages/iw-6.17-x86_64.imuxpkg|Command-line configuration tool for nl80211 wireless devices
+kmod|34|x86_64|zlib xz zstd|2ea48becb1550951c3f9ceacadfc89c96533a7f4fae1671d3473c0a8d05107e6|packages/kmod-34-x86_64.imuxpkg|Linux kernel module management tools and libraries
+less|643|x86_64|ncurses|aeb2852d6df8958c1be8064b0f01a9ea691ac3e5cfb8efd4a08384df8000182b|packages/less-643-x86_64.imuxpkg|Terminal pager program
+libcap|2.69|x86_64||41ede7e771f2b13b578c9a8857309071e577107906661c9830ee8ef1fdadf410|packages/libcap-2.69-x86_64.imuxpkg|POSIX capabilities library
+libffi|3.4.6|x86_64||3557cc159055d658aced2ad008687bb30ddcb4d9b196616efbff382bf82eb3f8|packages/libffi-3.4.6-x86_64.imuxpkg|Portable foreign-function interface library
+libnl3|3.12.0|x86_64||9a8752e50e61b8740a8cc3c8d30b3b3ba8a42fff3c3198275a29be344757cd19|packages/libnl3-3.12.0-x86_64.imuxpkg|Netlink Protocol Library Suite
+libpng|1.6.42|x86_64|zlib|764d06f5ffeae49838c2e3f687cd1a73b1f2a30d17079facad51eb41ae05ea08|packages/libpng-1.6.42-x86_64.imuxpkg|Official PNG reference library
+libtool|2.4.7|x86_64|m4|4a904cc5cf6b319d29bdf0f9c45c2523c2a2b4c073d1dd855a0510983ce51e85|packages/libtool-2.4.7-x86_64.imuxpkg|Generic library support script
+libusb|1.0.30|x86_64|eudev|e3cb74f9aec4fa3f8af60c1c3f36ffd13a10f1d14d813b2d3b427cc6e219b7df|packages/libusb-1.0.30-x86_64.imuxpkg|Userspace USB device access library
+libxcrypt|4.4.38|x86_64||c965bc106975fc760466e5d849447ea7a211937f8b5286fd5bac777cbb5798ec|packages/libxcrypt-4.4.38-x86_64.imuxpkg|Extended crypt library with password hashing APIs
+m4|1.4.19|x86_64||fbfacfd2e9f20c893531ef8e97098a72bc459d32aa7f5c8ea3b40816477ad847|packages/m4-1.4.19-x86_64.imuxpkg|GNU macro processor
+make|4.4.1|x86_64||cab6ca1c7d153fad2f5da74fc2a76c4430ae3843264442ad2dc26f1be3d1f82a|packages/make-4.4.1-x86_64.imuxpkg|Tool that controls generation of executables from sources
+meson|1.12.1|x86_64||0aa704a01395df6db795be364b2a4c6a1cc75c10879d138c2ffdcf3c8b7e0259|packages/meson-1.12.1-x86_64.imuxpkg|High-level build system written in Python
+mpc|1.3.1|x86_64|gmp mpfr|b0678eba3f8fed353a9ad9bebfb27c8112b98350d6c64eb2799a34860697051e|packages/mpc-1.3.1-x86_64.imuxpkg|Multiple-precision complex number library
+mpfr|4.2.1|x86_64|gmp|c3cd8f7fefa550f79d4af88f75624b5450353b78de86c2fa203674496b667469|packages/mpfr-4.2.1-x86_64.imuxpkg|Multiple-precision floating-point library
+nano|7.2|x86_64|ncurses|cb2864e41df00aa4c5da014cbff283c4f47f5841969495886ea3f779550ceaac|packages/nano-7.2-x86_64.imuxpkg|Small, friendly text editor
+ncurses|6.4|x86_64||5c4cf66a4c53a03cfa7cd24576dfc652b44b14eddde5278b83f943dc0d27e79d|packages/ncurses-6.4-x86_64.imuxpkg|Terminal-independent text UI library (wide-char build)
+ninja|1.11.1|x86_64|python|44997e0d0d61740ade557b7862ed4eb055f707a71349856f16ef58ee21d2db16|packages/ninja-1.11.1-x86_64.imuxpkg|Small, fast build system
+parted|3.8|x86_64||595640c18dcfd948563915fb15877d21da7cb322a131cd562864c96613f304ca|packages/parted-3.8-x86_64.imuxpkg|
+perl|5.38.2|x86_64||7861c5ac946c976618363961ec21c110f840362032c617edbcbe068db5caf633|packages/perl-5.38.2-x86_64.imuxpkg|The Perl scripting language
+pkgconf|2.1.0|x86_64||1624267ca2928cd25e48156e0c5409995bc90fce57468dd70654ec7f64cf7313|packages/pkgconf-2.1.0-x86_64.imuxpkg|Compiler and linker flag helper (pkg-config replacement)
+procps-ng|4.0.4|x86_64|ncurses|19856bb939bc959f5185e627c2b13496f2600722f367d01620ae61eabd8a8fdb|packages/procps-ng-4.0.4-x86_64.imuxpkg|Utilities for browsing /proc (ps, top, free, ...)
+python3|3.14.10|x86_64|ca-certificates|8809503daf0ee4625dc11aaa0379fc5644a7fdb0fa7fc59e04de501fc77ca12e|https://github.com/imux64/bin-ports/releases/download/v2026.12.24/python3-3.14.10-x86_64.imuxpkg|Python programming language runtime
+readline|8.2|x86_64|ncurses|06f4ab379670920f4f15a53c982854feb98b789b69c8ad8f338683f6153f7c2d|packages/readline-8.2-x86_64.imuxpkg|Command line editing library
+rsync|3.2.7|x86_64||008401647bf711a90cfdda2caacd50f987d256d22afcac1d31d6f92ee7786e7a|packages/rsync-3.2.7-x86_64.imuxpkg|Fast incremental file transfer
+scdoc|1.11.4|x86_64||4517a1916cdf8006f8fe782861044b83e97f95d918e7011cbcb3f5b0932605a1|packages/scdoc-1.11.4-x86_64.imuxpkg|Tool for generating roff manual pages
+sed|4.9|x86_64||074cf6d2d7c29e742f7eee67e241ef244dd797a4f52999daaa1631b48368eb4b|packages/sed-4.9-x86_64.imuxpkg|Stream editor for filtering and transforming text
+shadow|4.20.5|x86_64||c7b0a10e2556260c07f4a41ecc45a39ec6522ed2299047d7c226674b83cb977c|packages/shadow-4.20.5-x86_64.imuxpkg|Password and user account management utilities
+sqlite|3.45.1|x86_64|readline zlib|f5142a2d29b1096478d9be83cfe7dd0c4de69fcc4e277391aef4bb18467d3317|packages/sqlite-3.45.1-x86_64.imuxpkg|Self-contained SQL database engine
+squashfs-tools|4.7.5|x86_64|xz zlib zstd|1190aa56d2c02bc565345ba643284d6b21b11617a490c5834ab65e01d25ae077|packages/squashfs-tools-4.7.5-x86_64.imuxpkg|Tools for creating and extracting SquashFS images
+sysvinit|3.18|x86_64|libxcrypt|70a4d0d50bb3c1d367042c3eb9b720cfc0200e9c44a2341bbc6d46644a7a7595|packages/sysvinit-3.18-x86_64.imuxpkg|System V init, shutdown, reboot and runlevel utilities
+tar|1.35|x86_64||cd1e7adf56328edd282a3310cc23c58b3bf7bb40993b820e5b26dfd5a26f2ed6|packages/tar-1.35-x86_64.imuxpkg|GNU tape archiver
+texinfo|7.3|x86_64|ncurses|cfe9480fe0b0d17010a4708d814a5ac35d8c93184ef9c22f7ef3fd1ccdfa4c61|packages/texinfo-7.3-x86_64.imuxpkg|GNU documentation system (info, makeinfo)
+tzdata|2026f|x86_64||120f9e75d005514f02da7ae25d4c181999550fa5e84d32ce0000a2899dc2f4a7|packages/tzdata-2026f-x86_64.imuxpkg|IANA time zone database and utilities
+util-linux|2.39.3|x86_64|ncurses|ed24311188ae788675af27265294769cefbd3ce706a9fef3bd5b390e069828ae|packages/util-linux-2.39.3-x86_64.imuxpkg|Essential system utilities (mount, lsblk, fdisk, ...)
+wireless-regdb|2026.09.03|x86_64||94a757164086cea9433b3f465e9a8a882bd9a5a3ca659053e74e76dad1a04833|packages/wireless-regdb-2026.09.03-x86_64.imuxpkg|Regulatory database used by Linux wireless drivers
+wpa_supplicant|2.12.2|x86_64|libnl3 openssl readline|8badd3a0050eb50316594d83a0cbfc31ec508d75c661dd22a8470846b4cdbf4c|packages/wpa_supplicant-2.12.2-x86_64.imuxpkg|WPA/WPA2/IEEE 802.1X supplicant for wireless networks
+xorgproto|2023.2|x86_64||f4e2f74f224d4ca74366ef4e048910144831d6c8a71b249041f905fd44743241|packages/xorgproto-2023.2-x86_64.imuxpkg|X.Org protocol headers
+xz|5.4.6|x86_64||a4e52198402ed0fc8cc74b599c1ceb542036a2b6b66ab4202233819c84f6865a|packages/xz-5.4.6-x86_64.imuxpkg|XZ/LZMA compression tools and library
+zlib|1.3.1|x86_64||0bcf5b75ec0eba88baecaae0eedc2574fff01669e57465cd2f6bb0aa2b3221cc|packages/zlib-1.3.1-x86_64.imuxpkg|Compression library implementing deflate
+zstd|1.5.5|x86_64||25a4a55b1dab0d01adebbba386da9ab862405023747136c2b2c14692952e9733|packages/zstd-1.5.5-x86_64.imuxpkg|Fast real-time compression algorithm
+openssl|3.2.1|x86_64|zlib|d701403906070547b73c624916e0329ba44afdecc2ef0edf866c0c170ee86cf2|packages/openssl-3.2.1-x86_64.imuxpkg|TLS/SSL toolkit and general-purpose crypto library
+python|3.12.2|x86_64|openssl zlib libffi expat sqlite readline xz bzip2 ncurses|bb21b8680ca7203b5b610d79a32f8e47b6ec0bd8f6edebfb3ec53397921fd284|https://github.com/imux64/bin-ports/releases/download/v2026.12.24/python-3.12.2-x86_64.imuxpkg|The Python programming language
+vim|9.2.1559|x86_64|ncurses|d7f750264e19a0642a2f0e50d0250ee9e8766c4b812f112167e34bec0e7d8a2a|packages/vim-9.2.1559-x86_64.imuxpkg|Highly configurable text editor
+xcb-proto|1.16.0|x86_64|python|7e9cdd8f375f28c6f0cae3e15dfa3ab7b3e4c783fcc86eb86c69294c3e05e65d|packages/xcb-proto-1.16.0-x86_64.imuxpkg|XML protocol descriptions for XCB
+libpthread-stubs|0.5|x86_64||13210685a769af2e0db2180fe23897b00a287e81754491a85f8e0ce4336bfa0f|packages/libpthread-stubs-0.5-x86_64.imuxpkg|Pthread stubs needed by libxcb
+xorg-util-macros|1.20.2|x86_64||3b709638eddf2ac6823b5346c899a48336037364c2d3cf01f9f74dcb4324b171|packages/xorg-util-macros-1.20.2-x86_64.imuxpkg|Autoconf macros used by modular X.org packages
+libXau|1.0.11|x86_64|xorgproto|77a2f2cb7342fcc102d1e6e51b39468a47e3fa88672cf323c5027d532f21bc71|packages/libXau-1.0.11-x86_64.imuxpkg|X authorization library
+libXdmcp|1.1.5|x86_64|xorgproto|6652f17120b97b9d0000bbdbcc38edd07f6897a410e353651c18cfcf9d71e8b3|packages/libXdmcp-1.1.5-x86_64.imuxpkg|X display manager control protocol library
+libxcb|1.16|x86_64|xcb-proto libpthread-stubs libXau libXdmcp python|cbb67fd946d6a03965a41a98533cd44b979140123aa263d9e1771257c7474938|packages/libxcb-1.16-x86_64.imuxpkg|X protocol C binding
+libX11|1.8.7|x86_64|xorgproto xtrans libxcb|3a2b19cae38d45bc0292bb7a22ac05b5eaad56e36989c56c7d1984834e201d8d|packages/libX11-1.8.7-x86_64.imuxpkg|Xlib client library
+libXext|1.3.7|x86_64|libX11 xorgproto|bed5a99de5c70c4c9d85d6b3929bb522281c0c11ace37aa39007134cf70e9ba4|packages/libXext-1.3.7-x86_64.imuxpkg|X11 miscellaneous extensions library
+libXrender|0.9.13|x86_64|libX11 xorgproto|f49620143c49eff03cd9690fef41155294ed5ebde479d9f1ce0b2199518d3b15|packages/libXrender-0.9.13-x86_64.imuxpkg|X Rendering Extension client library
+libXfixes|6.0.2|x86_64|libX11 xorgproto|89502f9398d2f3fd854bf65bd06ba9320ad89180b49906c1354395370cff8b38|packages/libXfixes-6.0.2-x86_64.imuxpkg|X11 Fixes extension library
+libXi|1.8.4|x86_64|libX11 libXext libXfixes xorgproto|aace3d20e84bd2eed258877f3282ee7d4e9cb8d5413bc8fc16205ac558238281|packages/libXi-1.8.4-x86_64.imuxpkg|X Input Extension library
+libXrandr|1.5.5|x86_64|libX11 libXext libXrender xorgproto|1cac00a5f18cd51939d42e0c33096bb45a5942c1101459e3c1d2a410929cff57|packages/libXrandr-1.5.5-x86_64.imuxpkg|X11 Resize, Rotate and Reflection extension library
+libXinerama|1.1.6|x86_64|libX11 libXext xorgproto|d5057926a2255a42417c20731df8812a94d654b1efd83b83faceadee1b45c97b|packages/libXinerama-1.1.6-x86_64.imuxpkg|X11 Xinerama extension library
+libXcursor|1.2.3|x86_64|libX11 libXfixes libXrender|e14c7106a2b819769599ab3295c979aa5aa12693200012eb8ca55e557fed3c89|packages/libXcursor-1.2.3-x86_64.imuxpkg|Client-side cursor loading library for X
+libXcomposite|0.4.7|x86_64|libX11 libXfixes|4caf1cc1c0dc905a56467abb1b577afa731ebba60308e6f34d6984eee5578e10|packages/libXcomposite-0.4.7-x86_64.imuxpkg|X Composite extension library
+libXdamage|1.1.7|x86_64|libX11 libXfixes|1b0f43679c31d29a56775c52fa7ce9be3332852194c1e7e6a562c5675afbcbcf|packages/libXdamage-1.1.7-x86_64.imuxpkg|X11 Damage extension library
+fontconfig|2.15.0|x86_64|freetype expat|df3b68ace61db5f6da1bae6792dcf39a59c6c13da88b1c3e957e7e6cdc235cac|packages/fontconfig-2.15.0-x86_64.imuxpkg|Font configuration and lookup library
+libXft|2.3.9|x86_64|fontconfig freetype libXrender libX11|05cf27ca9b55f977245a34a5b350317e85a7fb8d03d818f2a9a7bc5d76989ea7|packages/libXft-2.3.9-x86_64.imuxpkg|X11 font rendering library
+libfontenc|1.1.10|x86_64|zlib|8bec3c5def5e37ea19cb5ec98ad861501dbabb0d186d308e8d3303a991364321|packages/libfontenc-1.1.10-x86_64.imuxpkg|X11 font encoding library
+libXfont2|2.0.10|x86_64|freetype libfontenc xorgproto xtrans zlib|3c30d94a996e0cf4b387f4caaf456149b3bc53a6e2630cc08942029a0898f3fd|packages/libXfont2-2.0.10-x86_64.imuxpkg|X11 font rasterisation library
+libICE|1.1.2|x86_64|xorgproto xtrans|d6e77d8f0babd4631c10f549103fcc97f3a5c901580946bbbc4bf93a089e0769|packages/libICE-1.1.2-x86_64.imuxpkg|X11 Inter-Client Exchange library
+libSM|1.2.6|x86_64|libICE util-linux xorgproto xtrans|7f9e5490f0c04b4acc69df91c85c081a4e6720de3561cb27b801a38a09345322|packages/libSM-1.2.6-x86_64.imuxpkg|X11 Session Management library
+libXt|1.3.1|x86_64|libICE libSM libX11|c6c86ead736c83afe1fd1baccb5e5155bc1aef47014feb25b727fe84cb8ab93d|packages/libXt-1.3.1-x86_64.imuxpkg|X11 Toolkit Intrinsics library
+libXmu|1.3.1|x86_64|libX11 libXext libXt|6769916013d313fa868e91690ecb28a63906134b0f6ce41224a3120423927043|packages/libXmu-1.3.1-x86_64.imuxpkg|X11 miscellaneous utility library
+libXpm|3.5.19|x86_64|libX11 libXext libXt|a920187724a4816589df21a54e3d3b74331fbf3f54d19606d403bc66d6d24466|packages/libXpm-3.5.19-x86_64.imuxpkg|X11 Pixmap image library
+libXaw|1.0.16|x86_64|libX11 libXext libXmu libXpm libXt xorgproto|faf44d7254d435183f358289da6dcfbd926c76fb904b35b97c31d434fd3a0e1d|packages/libXaw-1.0.16-x86_64.imuxpkg|X11 Athena Widgets library
+libXv|1.0.13|x86_64|libX11 libXext|da27e28f28dcd72bb2f354fc62887b594fb80359f4f702424760fda2ecf438a2|packages/libXv-1.0.13-x86_64.imuxpkg|X11 Video Extension library
+libXxf86vm|1.1.7|x86_64|libX11 libXext xorgproto|bc4bd7345d38b80cb75e682300d01210b480f29c3e72aa49d22ecef40095e7ce|packages/libXxf86vm-1.1.7-x86_64.imuxpkg|X11 XFree86 Video Mode Extension library
+libxkbfile|1.2.0|x86_64|libX11 xorgproto|22589a27da4578befed2dfbfc9cdc48448cfdb97d28f86de706b33d5296b2c16|packages/libxkbfile-1.2.0-x86_64.imuxpkg|X11 keyboard configuration file library
+xkeyboard-config|2.49|x86_64||ff4fd77cea6672e423d3f7a11bfd7c1a207cce2e74ec13458006b83fabac004f|packages/xkeyboard-config-2.49-x86_64.imuxpkg|X11 keyboard configuration database
+xkbcomp|1.5.0|x86_64|libX11 libxkbfile|897e604ab30cb6986d1831774329c07ee6c8d91f6b135358432146512e21a3ab|packages/xkbcomp-1.5.0-x86_64.imuxpkg|XKB keyboard description compiler
+pixman|0.46.4|x86_64||12c454b0fd1cbc2b8d4af0564734ee145ef938a39bf84c84a60a466f85abaa40|packages/pixman-0.46.4-x86_64.imuxpkg|Low-level pixel manipulation library
+libpciaccess|0.19|x86_64|zlib|3a8e9f38f05f761986e88dca775c8cf9b3b8c1ac4aa453dfebf9afae7fed33f7|packages/libpciaccess-0.19-x86_64.imuxpkg|X11 PCI access library
+libdrm|2.4.134|x86_64|eudev libpciaccess|f9cac7a2aded3de744592176a9bf43d9322e16a1b4a7ad629480f891f965bb01|packages/libdrm-2.4.134-x86_64.imuxpkg|Userspace interface to Linux Direct Rendering Manager
+libxcvt|0.1.3|x86_64||b0600e0dc112390ef56df0a357f534706d3e8b1c87824b736a2f7a40174104a9|packages/libxcvt-0.1.3-x86_64.imuxpkg|VESA Coordinated Video Timing library
+font-util|1.4.2|x86_64||69c752cf002b43220ef4fb4df6e929e046ae8eff479c8f59e1c92728aaedc761|packages/font-util-1.4.2-x86_64.imuxpkg|X.Org font package utilities and font maps
+xorgproto|2026.1|x86_64|xorg-util-macros|1fa6629a8c7927e2bd703f6bc736a8a6f6f9a0237d5e7930dc908563627d8ee7|packages/xorgproto-2026.1-x86_64.imuxpkg|X.Org X11 protocol headers
+libglvnd|1.7.0|x86_64|libX11 libXext xorgproto|990db92b0739fbcdd4e45dc46753c507ecdd13c56035519b8e5ddf1a91860a5a|packages/libglvnd-1.7.0-x86_64.imuxpkg|The GL Vendor-Neutral Dispatch library
+xcb-proto|1.17.0|x86_64|python|303c686edce665cc454a93c26fa977d8f070537d49f67d7832a3565ce6219990|packages/xcb-proto-1.17.0-x86_64.imuxpkg|XML protocol descriptions for XCB
+libxshmfence|1.3.3|x86_64||1867a2cf124b88d5a7b6e28fb9884dc32ea97fc8bff49debc14d43e7e1429df0|packages/libxshmfence-1.3.3-x86_64.imuxpkg|
+mesa|25.2.8|x86_64|libdrm libxcb libX11 libXext xorgproto libglvnd expat libxshmfence|c4bb8dddb82787fbc88d5799883f639a96b9fd2f0fcb9c0f4e1dfa3f95c3d148|packages/mesa-25.2.8-x86_64.imuxpkg|OpenGL libraries and graphics drivers
+libepoxy|1.5.10|x86_64|libglvnd libX11|32b4334d03ebbe055c5e09dd2cd33f58640ea74af28d21af7f0813ee944eb8ac|packages/libepoxy-1.5.10-x86_64.imuxpkg|
+mtdev|1.1.7|x86_64||414d94f56ef8b4d3f8fd79fd4525f510728d99340d691c1ccb39cee38d325ab8|packages/mtdev-1.1.7-x86_64.imuxpkg|
+libevdev|1.14.0|x86_64||2fdeeb0ed95d10f659b7856bb06d7938070f24ee6b7391d8382a0c84691c93a8|packages/libevdev-1.14.0-x86_64.imuxpkg|
+libxkbcommon|1.13.3|x86_64|libxcb xkeyboard-config|31394c7340ee57f68dfb32ebe79a187e6a0214875d07e5b264f6a5981d8e3736|packages/libxkbcommon-1.13.3-x86_64.imuxpkg|
+libinput|1.33.1|x86_64|eudev libevdev mtdev|8cec9b991f33b3aa4aa2339a146a06c4a43e7b46ceded6363a49032742beeff1|packages/libinput-1.33.1-x86_64.imuxpkg|
+libXres|1.2.3|x86_64|libX11 libXext xorgproto|c99b636e0efeddef815b310ebbfca4c067f79983e4cd0bda53b703e42225a643|packages/libXres-1.2.3-x86_64.imuxpkg|
+xtrans|1.5.0|x86_64||12fc61bdc2a82733471a41ed386e6c823199e146acd482866ca94fd0b6aa5ba1|packages/xtrans-1.5.0-x86_64.imuxpkg|X transport library
+xtrans|1.6.0|x86_64||6919b80ab3cb59cc13470ee23862efcd79fe2f45f8d237a63f0d336fe2d385a2|packages/xtrans-1.6.0-x86_64.imuxpkg|
+xorg-server|26.1.0|x86_64|eudev font-util pixman libxcvt libdrm libpciaccess libXfont2 libXau libXdmcp libxkbfile xorgproto xtrans xkeyboard-config xkbcomp libepoxy|ed08b279cf455f4e3ed5d590beac606f9ebe24d356c3d93b44078ae421208b17|packages/xorg-server-26.1.0-x86_64.imuxpkg|X.Org X11 display server
+xf86-input-libinput|1.5.0|x86_64|libinput libX11 libXi xorg-server xorgproto|04e72ee0057d292b654bfd7a5f282e4e2328360720a1f9eb961d6c988f0b9435|packages/xf86-input-libinput-1.5.0-x86_64.imuxpkg|
+xf86-input-evdev|2.11.0|x86_64|libevdev mtdev xorg-server xorgproto|2df0d5114602e8d92c9af94d8c21b2827936453dc3cd64664b4fb3da1f310c9e|packages/xf86-input-evdev-2.11.0-x86_64.imuxpkg|
+xf86-video-intel|2.99.917.939|x86_64|libdrm libpciaccess pixman libX11 libxcb libXi xorg-server xorgproto eudev xorg-util-macros|3f6b82f291de7c847355e0c2bb41f629b0fa03e5924d0455b6cc612a6495d93f|packages/xf86-video-intel-2.99.917.939-x86_64.imuxpkg|
+xrandr|1.5.4|x86_64|libX11 libXrandr libXrender|f8599c6ad854364e4bbe093b30ea5d0bcd05de9792a176f0bb0069d66354227e|packages/xrandr-1.5.4-x86_64.imuxpkg|
+xinput|1.6.4|x86_64|libX11 libXi libXinerama libXrandr libXext xorgproto|5d49d19e8777833efb60e48320cf8f18a4aa9322bd5ec234ef2004d583e37eb9|packages/xinput-1.6.4-x86_64.imuxpkg|
+xset|1.2.6|x86_64|libX11 libXext libXmu xorgproto|3c74da9aba66838c80fad6276ad9c1697e95e3a3931e5445e0028f142234384b|packages/xset-1.2.6-x86_64.imuxpkg|
+xprop|1.2.8|x86_64|libX11 libXmu|e68c70d2b403f9b7458823dccc60cd0f982c13ed336c85e3df197d0cf8d7d1dc|packages/xprop-1.2.8-x86_64.imuxpkg|
+xwininfo|1.1.6|x86_64|libX11 libXext libXmu libxcb xorgproto|cb089418dea378880cc9a6e50b1e911a6d07e05686f0aae2c2815d400c6fad41|packages/xwininfo-1.1.6-x86_64.imuxpkg|
+xev|1.2.7|x86_64|libX11 libXrandr xorgproto|ad20caaf3c4fa2cb8c16237e9176dd10ba55d0a65e98c753923b963c1c1bb00f|packages/xev-1.2.7-x86_64.imuxpkg|
+xbitmaps|1.1.4|x86_64||80940c95d0487fbb40ce930260c757b429dd4fbb5ba4442125d99fcf550f0610|packages/xbitmaps-1.1.4-x86_64.imuxpkg|
+xsetroot|1.1.4|x86_64|libX11 libXcursor libXmu xbitmaps xorgproto|edf66ee01eaab827a09aad81e7875b24b953d89f058c201e02bd966d2578622d|packages/xsetroot-1.1.4-x86_64.imuxpkg|
+xauth|1.1.5|x86_64|libX11 libXau libXext libXmu|f0683b90a1062beec1964b6523765072b4cec490f2884907cce21bf57a48eb04|packages/xauth-1.1.5-x86_64.imuxpkg|
+xmodmap|1.0.12|x86_64|libX11 xorgproto|02996ebe47de0bd8deb4c9b2cce0f60232b336de61c4bf493657a276a570389e|packages/xmodmap-1.0.12-x86_64.imuxpkg|
+xmessage|1.0.7|x86_64|libX11 libXaw libXt|dde8e1f56834847aa2515e9e9e4b51bf087dbf35bbd12efb5a116cf47c621599|packages/xmessage-1.0.7-x86_64.imuxpkg|
+xeyes|1.3.1|x86_64|libX11 libxcb libXext libXi libXmu libXrender libXt xorgproto|684ff3aa0db2628a38bbab3cdefd13f73ff15cc69843b62e6eba5dd61db63143|packages/xeyes-1.3.1-x86_64.imuxpkg|
+xclock|1.2.1|x86_64|libX11 libXaw libXft libxkbfile libXmu libXrender libXt xorgproto|f56f6e6c84723ebfcf0ecc2759738a04cf8a0ef614c975e9715036801fe4b6dd|packages/xclock-1.2.1-x86_64.imuxpkg|
+xkill|1.0.7|x86_64|libX11 libXmu|10da12a69d605053a9f83f5a2bcc40d825c5e048ff7acbbfeca2c1d4747ac7e4|packages/xkill-1.0.7-x86_64.imuxpkg|
+xclipboard|1.1.6|x86_64|libX11 libXaw libXmu libXt libxkbfile|1216c588d4d8f90489ec604e53d8c3af8e89b437fce6c4f61e17f303f4c3b70d|packages/xclipboard-1.1.6-x86_64.imuxpkg|
+xterm|415|x86_64|ncurses libX11 libXaw libXext libXft libXmu libXpm libXt|7183ea8b248e38f3ae36331bd103ec25dce5e286095e957a4b190bb0528058f1|packages/xterm-415-x86_64.imuxpkg|
+xhost|1.0.10|x86_64|libX11 libXmu xorgproto|af073b238d1a9e414dd247466f799174a16bbed41aaa84747394f3eb78535a5e|packages/xhost-1.0.10-x86_64.imuxpkg|
+xinit|1.4.4|x86_64|libX11 xauth xorg-server xterm|43dd62603c1510df8493842242152d6b61602fffe642545796337dd4a046ca9d|packages/xinit-1.4.4-x86_64.imuxpkg|
+xvinfo|1.1.6|x86_64|libX11 libXv xorgproto|d0a0858859abd18cf3106a4ca8cbb7622967ad9a69f6309feba5977145345852|packages/xvinfo-1.1.6-x86_64.imuxpkg|
+pcre2|10.50|x86_64|zlib bzip2|3c3ad05f6ce7af3d142a63c0fca0ac76d5a3872bcb7da08954c24b2c9dfedcd6|packages/pcre2-10.50-x86_64.imuxpkg|
+glib|2.90.3|x86_64|pcre2 libffi zlib util-linux|da9d08f1e550ef3d524f75e97234923aa0c715332f674a17eba5d1c5c2e77ead|packages/glib-2.90.3-x86_64.imuxpkg|
+gobject-introspection|1.86.0|x86_64|glib libffi zlib python3|0e96a67019cf0538cfd8dc381b70e797633ec4b73361d36e28681416646d1c66|packages/gobject-introspection-1.86.0-x86_64.imuxpkg|
+dwm|6.8|x86_64|fontconfig freetype libX11 libXft libXinerama libXrender|16c4a225624383190e2fbbf4e77a99cdb3b49691598667c394ee3d2307944c58|packages/dwm-6.8-x86_64.imuxpkg|
